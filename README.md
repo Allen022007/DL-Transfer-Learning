@@ -40,9 +40,9 @@ Evaluate the model with test accuracy, confusion matrix, classification report, 
 
 ## PROGRAM
 
-### Name: ABISHEIK PRIYAN V
+### Name: W Allen Johnston Ozario
 
-### Register Number: 212224230005
+### Register Number: 212224110004
 
 ```python
 
